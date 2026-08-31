@@ -96,4 +96,15 @@ Setelah database berhasil di-seed, Anda dapat masuk menggunakan akun administrat
 * **Email:** `admin@inventaris.com`
 * **Password:** `password`
 * **Level Akses:** Administrator (Level 1)
-# Inventaris
+
+---
+
+## 📋 Syarat Penggunaan (Terms of Use)
+
+Untuk menjaga keamanan, akurasi data, dan ketertiban administrasi aset, pengguna sistem **Inventaris USK** wajib mematuhi ketentuan berikut:
+
+1. **Kepatuhan Hak Akses:** Pengguna hanya diperbolehkan mengakses fitur dan data yang sesuai dengan level akun masing-masing (Administrator, Operator, atau Kepala Gudang).
+2. **Kerahasiaan Kredensial:** Setiap pengguna bertanggung jawab penuh atas keamanan akunnya. Akun administrator default (`admin@inventaris.com`) wajib segera diganti kata sandinya setelah instalasi pertama di lingkungan produksi.
+3. **Validitas Data Transaksi:** Input data peminjaman barang harus sesuai dengan kondisi nyata, termasuk jumlah barang dan estimasi tanggal kembali yang rasional.
+4. **Verifikasi Pengembalian:** Setiap barang yang telah dikembalikan oleh pegawai wajib diverifikasi oleh Operator melalui sistem agar stok inventaris terhitung kembali dengan benar.
+5. **Tanggung Jawab Kerusakan:** Kondisi barang saat dipinjam dan dikembalikan harus dilaporkan secara jujur untuk memudahkan pelacakan status aset (Baik/Rusak).
