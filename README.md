@@ -87,6 +87,14 @@ php artisan serve
 ```
 Aplikasi Anda sekarang dapat diakses melalui browser di alamat [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
+### 7. Integrasi IDE Helper (Opsional - Untuk Pengembangan)
+Proyek ini dilengkapi dengan `laravel-ide-helper` untuk mempermudah autocompletion rute, model, dan view di editor Anda (seperti VS Code atau PHPStorm). Jika Anda ingin menggenerasi berkas helper lokal, jalankan perintah berikut:
+```bash
+php artisan ide-helper:generate
+php artisan ide-helper:models -N
+php artisan ide-helper:meta
+```
+
 ---
 
 ## 🔐 Akun Default untuk Login Pengujian
